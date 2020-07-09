@@ -37,3 +37,22 @@ Langkah-langkah membuat Form-Login dan Register dengan Framework CodeIgniter
 
 10. Buka controllers lalu buka file baru dengan nama user.php kemudian buka views > templates > buka content.php ketik script seperti gambar dibawah ini
 ![10](https://user-images.githubusercontent.com/62334243/87088281-b48bda00-c25e-11ea-9e95-f8e81e61412f.png)
+
+11. Buka views > templates > buka wrapper.php tulis juga scriptnya seperti gambar dibawah ini
+![11](https://user-images.githubusercontent.com/62334243/87088580-3976f380-c25f-11ea-8fdd-be4cedd80440.png)
+
+12. Buka controllers kemudian buka file user.php, ketik scriptnya.
+![12](https://user-images.githubusercontent.com/62334243/87088582-3a0f8a00-c25f-11ea-8ca5-826b9aac445b.png)
+![12 lanjutan](https://user-images.githubusercontent.com/62334243/87088589-3e3ba780-c25f-11ea-9eca-73c2376c5cba.png)
+
+13. Configurasi bagian routes.php yaitu pada line 20 $routes->setDeafaultController('Home'); diubah menjadi $routes->setDeafaultController('user'); kemudian pada bagian line 34 $routes->get('/','Home::index'); diubah menjadi $routes->get('/','User::index');
+![13](https://user-images.githubusercontent.com/62334243/87088591-3e3ba780-c25f-11ea-9b92-91e2793aa962.png)
+
+14. Maka tampilan pada localhost/login seperti gambar dibawah ini
+![14](https://user-images.githubusercontent.com/62334243/87088594-3ed43e00-c25f-11ea-896e-41de229c3ed1.png)
+
+15. Kemudian untuk pembuatan registes, buka login > public > template > pages > buka file auth-register.html kemudian copy scriptnya dan paste pada file register.php, buka controllers kemudia buka file user.php dan ketikan script untuk pembuatan register. Dari line 18 sampai 47.
+![15](https://user-images.githubusercontent.com/62334243/87088597-41369800-c25f-11ea-9673-76644609eeeb.png)
+
+16. Lalu klik pada bagian 'Buat Akun Baru' pada halaman login, dan tampilan akan seperti ini
+![16](https://user-images.githubusercontent.com/62334243/87088598-41cf2e80-c25f-11ea-9b84-6c84a9d5088b.png)
