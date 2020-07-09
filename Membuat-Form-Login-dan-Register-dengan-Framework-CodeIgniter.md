@@ -56,3 +56,9 @@ Langkah-langkah membuat Form-Login dan Register dengan Framework CodeIgniter
 
 16. Lalu klik pada bagian 'Buat Akun Baru' pada halaman login, dan tampilan akan seperti ini
 ![16](https://user-images.githubusercontent.com/62334243/87088598-41cf2e80-c25f-11ea-9b84-6c84a9d5088b.png)
+
+17. Setelah itu masukan email dan password yang telah di buat. Maka tampilan nya akan seperti ini, jika email dan password yang dimasukan benar.
+![17](https://user-images.githubusercontent.com/62334243/87089364-8ad3b280-c260-11ea-8b85-fe4627e392ff.png)
+
+18. .Apabila email dan password yang dimasukan salah maka tampilan nya akan seperti ini.
+![18](https://user-images.githubusercontent.com/62334243/87089369-8c04df80-c260-11ea-8c6f-4829860125ae.png)
