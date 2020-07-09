@@ -26,11 +26,11 @@ Langkah-langkah membuat Form-Login dan Register dengan Framework CodeIgniter
 
 9. Buka login > public > template > pages > buka file auth-login kemudian copy scriptnya dan paste pada login.php, kemudian bagi script menjadi 3 bagian header.php, footer.php, login.php
 
-# HEADER
+### HEADER
 ![9 header](https://user-images.githubusercontent.com/62334243/87088248-aa69db80-c25e-11ea-961c-6a01e7e0d6f8.png)
-# FOOTER
+### FOOTER
 ![9 footer](https://user-images.githubusercontent.com/62334243/87088254-ac339f00-c25e-11ea-83ea-a04612cf8784.png)
-# LOGIN
+### LOGIN
 ![9 login](https://user-images.githubusercontent.com/62334243/87088258-ae95f900-c25e-11ea-9154-6504bcbf865f.png)
 ![9 login lanjutan 1](https://user-images.githubusercontent.com/62334243/87088266-b05fbc80-c25e-11ea-927c-cc1c0197601d.png)
 ![9 login lanjutan 2](https://user-images.githubusercontent.com/62334243/87088278-b2c21680-c25e-11ea-8a29-d3c825c4d50f.png)
